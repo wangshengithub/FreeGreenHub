@@ -2,7 +2,7 @@
 # FreeGreenHub
 获取 GreenHub 许可证。
 
-## 获取到的 GreenHub 许可证 （2027-01-02 10:03 （UTC时间）更新）
+## 获取到的 GreenHub 许可证 （2027-01-02 17:00 （UTC时间）更新）
 ```
 No license code
 No license code
